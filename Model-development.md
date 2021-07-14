@@ -1,5 +1,6 @@
-## Approach
+![](https://i.imgur.com/hIyJ6xp.png)
 
+## Approach
 Digital image analysis was chosen for the method of detecting changes. There are two main ways to check if the changes are legitimate or not:
 * Abnormally detection by using an Autoencoder or Isolation Forest
 * Image classification with a Convolutional Neural Network (the approach we went with).
