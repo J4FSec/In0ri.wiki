@@ -1,5 +1,3 @@
-# Motivation
-
 Defacement attacks are performed in the hopes of:
 * Causing political conflict
 * Showing off
