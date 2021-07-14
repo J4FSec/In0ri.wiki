@@ -1,5 +1,3 @@
-# Model development
-
 ## Approach
 
 Digital image analysis was chosen for the method of detecting changes. There are two main ways to check if the changes are legitimate or not:
