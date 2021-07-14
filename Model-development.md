@@ -38,4 +38,4 @@ Overfitting can be addressed with:
 * The addition of batch normalization layers
 
 ## Model evaluation
-The resulting model that is used for In0ri has an accuracy of 98.01%
+![](https://i.imgur.com/9YFUVji.png)
