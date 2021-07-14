@@ -3,6 +3,8 @@ Defacement attacks are performed in the hopes of:
 * Showing off
 * Warning the system administrator
 
+![](https://i.imgur.com/QqxLVAv.png)
+
 Some common attack techniques that has been used in defacement attacks are:
 * SQL Injection
 * Command Injection
